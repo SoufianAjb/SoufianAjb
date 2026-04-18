@@ -1,16 +1,15 @@
-## Hi there 👋
+# Bienvenue sur mon profil GitHub. 
 
-<!--
-**SoufianAjb/SoufianAjb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis actuellement étudiant en 2ème année de Licence Informatique au CERI (Centre d’Enseignement et de Recherche en Informatique) de l'Université d'Avignon. 
 
-Here are some ideas to get you started:
+## 👨‍💻 À propos de moi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Je travaille actuellement sur un projet de **visualisation d'algorithmes sur des graphes.**
+- En ce moment, j'apprends à maitrîser la puissance de Git.
+- Je développe mes compétences aussi notamment la programmation et la maîtrise des réseaux.
+
+## 🛠️ Langages
+
+* **Langages :** C++, Python, PHP, Java, Bash, HTML, CSS, Javascript
+* Environnement Cisco
+
